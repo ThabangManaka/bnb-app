@@ -171,6 +171,7 @@ input {
   aspect-ratio: 1 / 0.95;
   object-fit: cover;
   border-radius: 16px;
+  background: #ebebeb;
 }
 
 .guest-fav {

@@ -47,9 +47,9 @@ export const listings: Listing[] = [
       'Wake up to Atlantic views in this light-filled Camps Bay villa. The pool deck looks out over the Twelve Apostles, and the beach is a five-minute walk.',
     amenities: ['Wifi', 'Pool', 'Kitchen', 'Parking', 'Ocean view', 'Workspace'],
     images: [
-      'https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=80',
+      'https://picsum.photos/id/1018/1200/900',
+      'https://picsum.photos/id/1016/1200/900',
+      'https://picsum.photos/id/1015/1200/900',
     ],
   },
   {
@@ -70,8 +70,8 @@ export const listings: Listing[] = [
       'A compact loft with gallery walls, a barista coffee setup, and easy access to restaurants and rooftop bars.',
     amenities: ['Wifi', 'Kitchen', 'Workspace', 'Self check-in'],
     images: [
-      'https://images.unsplash.com/photo-1502672023488-70e25813eb80?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1400&q=80',
+      'https://picsum.photos/id/164/1200/900',
+      'https://picsum.photos/id/122/1200/900',
     ],
   },
   {
@@ -92,8 +92,8 @@ export const listings: Listing[] = [
       'A quiet cabin on a working wine farm. Walk to tasting rooms, then come back to a wood-fired pizza oven and a stargazing deck.',
     amenities: ['Wifi', 'Fireplace', 'Kitchen', 'Parking', 'Garden'],
     images: [
-      'https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d0?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=1400&q=80',
+      'https://picsum.photos/id/29/1200/900',
+      'https://picsum.photos/id/28/1200/900',
     ],
   },
   {
@@ -114,8 +114,8 @@ export const listings: Listing[] = [
       'Floor-to-ceiling windows, a balcony over the promenade, and morning swims a few steps from the building.',
     amenities: ['Wifi', 'Air conditioning', 'Kitchen', 'Beach access', 'Elevator'],
     images: [
-      'https://images.unsplash.com/photo-1499793983690-e8da18183a20?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1400&q=80',
+      'https://picsum.photos/id/1011/1200/900',
+      'https://picsum.photos/id/1013/1200/900',
     ],
   },
   {
@@ -136,8 +136,8 @@ export const listings: Listing[] = [
       'A restored farmhouse for slow weekends: hammocks, a long table under the trees, and huge Karoo skies.',
     amenities: ['Pool', 'Kitchen', 'Parking', 'Pets allowed', 'Firepit'],
     images: [
-      'https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1505691938895-1758d7fcb75f?auto=format&fit=crop&w=1400&q=80',
+      'https://picsum.photos/id/1040/1200/900',
+      'https://picsum.photos/id/1043/1200/900',
     ],
   },
   {
@@ -158,8 +158,8 @@ export const listings: Listing[] = [
       'A 28-square-metre cabin with a loft bed, rain shower, and a deck that sits in the trees.',
     amenities: ['Wifi', 'Kitchenette', 'Heating', 'Nature views'],
     images: [
-      'https://images.unsplash.com/photo-1518780664697-55e3ad937233?auto=format&fit=crop&w=1400&q=80',
-      'https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=1400&q=80',
+      'https://picsum.photos/id/188/1200/900',
+      'https://picsum.photos/id/129/1200/900',
     ],
   },
 ]
